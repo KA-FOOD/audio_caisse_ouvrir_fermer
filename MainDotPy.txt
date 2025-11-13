@@ -1,0 +1,37 @@
+from flask import Flask
+import os
+
+app = Flask(__name__)
+
+@app.route('/sound/open1')
+def play_open1():
+    os.system('curl "http://localhost:3000/api/v1/commands/?cmd=playplaylist&name=caisse_1_ouvrir"')
+    return 'Opening sound played!'
+
+@app.route('/sound/close1')
+def play_close1():
+    os.system('curl "http://localhost:3000/api/v1/commands/?cmd=playplaylist&name=caisse_1_fermer"')
+    return 'Closing sound played!'
+@app.route('/sound/open2')
+def play_open2():
+    os.system('curl "http://localhost:3000/api/v1/commands/?cmd=playplaylist&name=caisse_2_ouvrir"')
+    return 'Opening sound played!'
+
+@app.route('/sound/close2')
+def play_close2():
+    os.system('curl "http://localhost:3000/api/v1/commands/?cmd=playplaylist&name=caisse_2_fermer"')
+    return 'Closing sound played!'
+
+@app.route('/sound/open3')
+def play_open3():
+    os.system('curl "http://localhost:3000/api/v1/commands/?cmd=playplaylist&name=caisse_3_ouvrir"')
+    return 'Opening sound played!'
+
+@app.route('/sound/close3')
+def play_close3():
+    os.system('curl "http://localhost:3000/api/v1/commands/?cmd=playplaylist&name=caisse_3_fermer"')
+    return 'Closing sound played!'
+
+    
+if __name__ == '__main__':
+    app.run(host='0.0.0.0', port=5050)
