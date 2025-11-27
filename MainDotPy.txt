@@ -32,6 +32,42 @@ def play_close3():
     os.system('curl "http://localhost:3000/api/v1/commands/?cmd=playplaylist&name=caisse_3_fermer"')
     return 'Closing sound played!'
 
+@app.route('/sound/cb_only1')
+def cb_only1():
+    os.system('curl "http://localhost:3000/api/v1/commands/?cmd=playplaylist&name=cb_only1"')
+    return 'Credit card only played!'
+
+@app.route('/sound/esp_only1')
+def esp_only1():
+    os.system('curl "http://localhost:3000/api/v1/commands/?cmd=playplaylist&name=esp_only1"')
+    return 'Cash only played!'
+
+@app.route('/sound/cb_only2')
+def cb_only2():
+    os.system('curl "http://localhost:3000/api/v1/commands/?cmd=playplaylist&name=cb_only2"')
+    return 'Credit card only played!'
+
+@app.route('/sound/esp_only2')
+def esp_only2():
+    os.system('curl "http://localhost:3000/api/v1/commands/?cmd=playplaylist&name=esp_only2"')
+    return 'Cash only played!'
+
+@app.route('/sound/cb_only3')
+def cb_only3():
+    os.system('curl "http://localhost:3000/api/v1/commands/?cmd=playplaylist&name=cb_only3"')
+    return 'Credit card only played!'
+
+@app.route('/sound/esp_only3')
+def esp_only3():
+    os.system('curl "http://localhost:3000/api/v1/commands/?cmd=playplaylist&name=esp_only3"')
+    return 'Cash only played!'
+
+@app.route('/sound/panne_caisse')
+def panne_caisse():
+    os.system('curl "http://localhost:3000/api/v1/commands/?cmd=playplaylist&name=panne_caisse"')
+    return 'panne caisse played!'
+    
+    
     
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5050)
